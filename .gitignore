@@ -39,3 +39,7 @@
 
 # debug information files
 *.dwo
+/.vs
+MyProgForCall/MyProgForCall.vcxproj
+MyProgForCall/MyProgForCall.vcxproj.filters
+MyProgForCall/MyProgForCall.vcxproj.user
